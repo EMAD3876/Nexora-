@@ -1,0 +1,6 @@
+{
+  "name": "Nexora",
+  "description": "Modern, secure, one-page portfolio website for a freelance web development company.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
